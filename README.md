@@ -64,28 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Virtual Fly Brain (VFB) provides an interactive platform for Drosophila melanogaster neuroanatomy, imaging data, and connectomics. Researchers can explore detailed neuron anatomy, connectivity, gene expression, and access curated datasets through web tools, APIs, and downloadable resources. The site offers tutorials, workshops, and programmatic access via Python and R packages, supporting open science and collaborative research in neuroscience.
+Virtual Fly Brain (VFB) is an interactive web-based platform for neurobiologists to explore detailed neuroanatomy, neuron connectivity, and gene expression of Drosophila melanogaster. It integrates data from literature and imaging datasets, offering 3D visualization, search, and analysis tools without requiring registration or API keys.
 
-**Areas:** Neuroscience · Data · OpenScience · Drosophila · Bioinformatics
+**Areas:** Neuroscience · Data Visualization · Open Science · Drosophila · Bioinformatics
 
 ## Virtual Fly Brain on APIs.io
 
 Everything profiled for Virtual Fly Brain is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/virtualflybrain-org/](https://apis.io/providers/virtualflybrain-org/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
-
-- [Virtual Fly Brain API](https://apis.io/apis/virtualflybrain-org/virtual-fly-brain-api/) — Programmatic access to Virtual Fly Brain data and services as described in the documentation.
-- [Virtual Fly Brain API](https://apis.io/apis/virtualflybrain-org/virtualflybrain-org-api/) — Virtual Fly Brain API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-28); not the provider's own document.
-
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### Governance rules (1)
-
-Spectral rulesets for the provider's contracts.
-
-- [Virtual Fly Brain API Rules](https://apis.io/rules/virtualflybrain-org/virtualflybrain-org-rules/)
 
 #### Security (1)
 
@@ -99,28 +88,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://virtualflybrain.org/)
 - [Documentation](https://virtualflybrain.org/docs/)
+- [Getting started](https://virtualflybrain.org/docs/tutorials/vfb-mcp-guide/)
 - [API reference](https://virtualflybrain.org/docs/apis/)
+- [Support](https://virtualflybrain.org/about/contactus/)
 - [Blog](https://virtualflybrain.org/blog/news/)
 - [GitHub](https://github.com/VirtualFlyBrain)
 
 ## API Evangelist rating
 
-**Kin Score 27.5** — thin · rubric 0.27.0 · scored 2026-11-28
+**Kin Score 10.3** — minimal · rubric 0.30.0 · scored 2026-11-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 33.7 |
-| Contract governance | 79.1 |
-| Operational transparency | 5.3 |
-| Developer ergonomics | 19.0 |
+| Discoverability | 48.2 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 35.7 |
 | Access clarity | 0.0 |
 
-**Agent readiness 17.8** — agent-aware
+**Agent readiness 3.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | yes |
+| Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
@@ -140,10 +131,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/virtualflybrain-org/](https://apis.io/providers/virtualflybrain-org/).
 
